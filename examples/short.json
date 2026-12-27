@@ -1,0 +1,14 @@
+{
+  "batch": "demo-42", "currency": "USD", "opening_reserve": 0,
+  "events": [
+    {"id":"cap1","type":"capture","amount":1250,"order":"alpha"},
+    {"id":"cap1","type":"capture","amount":1250,"order":"alpha"},
+    {"id":"cap2","type":"capture","amount":800,"order":"beta"},
+    {"id":"ref1","type":"refund","amount":200,"order":"alpha"},
+    {"id":"ref2","type":"refund","amount":150,"order":"alpha"},
+    {"id":"fee1","type":"fee","amount":80},
+    {"id":"hold1","type":"hold","amount":100},
+    {"id":"bank1","type":"bank","amount":1000},
+    {"id":"bank2","type":"bank","amount":500}
+  ]
+}
